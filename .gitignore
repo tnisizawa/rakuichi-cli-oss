@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# 仮想環境
+.venv/
+venv/
+
+# パッケージ作成・インストールの生成物
+*.egg-info/
+build/
+dist/
+
+# エディタ・OS の生成物
+.DS_Store
