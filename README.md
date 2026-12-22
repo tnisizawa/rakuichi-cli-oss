@@ -138,7 +138,8 @@ python rakuichi_cli.py raw /ichibagt/api/IchibaAttribute/Search/20260401 genreId
 - `items` の各項目は API の応答そのままです（`ranking` は順位の順に並べ直します）。応答の `postageFlag` は `0` が送料込み、`1` が送料別です。
 - `--all` の途中でエラーになった場合も、取得済みの分は出力します。このとき `ok` は `false`、終了コードは 5 で、理由が `errors` に入ります。
 - 何も取得できなかったエラーは `{"ok": false, "error": "auth", "message": "..."}` の形で出ます。引数エラーは標準エラー出力だけに出ます。
-- アクセスキーはヘッダーで送り、URL には含めません。アプリケーション ID は一部を伏せて表示します。
+- アクセスキーはヘッダーで送り、URL には含めません。`keys` や `--verbose` では、アプリケーション ID の一部を伏せて表示します。
+- API が返す `itemUrl` と `shopUrl` には、アプリケーション ID がそのまま含まれます（`?rafcid=` の部分）。結果を人に渡すときは注意してください。
 
 ## 終了コード
 
